@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Result</title>
+</head>
+<body>
+    <h2>Loan Application Result</h2>
+
+    <p><strong>Name:</strong> {{ name }}</p>
+    <p><strong>Status:</strong> {{ status }}</p>
+    <p><strong>Risk Level:</strong> {{ risk_level }}</p>
+
+    {% if status == "Eligible" %}
+        <h3 style="color:green;">Congratulations! Your loan is approved.</h3>
+    {% else %}
+        <h3 style="color:red;">Sorry, you are not eligible for this loan.</h3>
+    {% endif %}
+
+    <br>
+    <a href="/">Back to Home</a>
+</body>
+</html>
